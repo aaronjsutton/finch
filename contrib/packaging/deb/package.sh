@@ -56,36 +56,36 @@ TEMP_BUILD_DIR="${SCRIPT_DIR}/TMP/build"
 
 # finch daemon
 FINCHD_PACKAGE="github.com/runfinch/finch-daemon"
-FINCHD_RELEASE="0.20.0"
-FINCHD_COMMIT="ef5d71ddf0a98f39f6ebcf0401b8706543c9f04e"
+FINCHD_RELEASE=""
+FINCHD_COMMIT=""
 FINCHD_SRC=finch-daemon-"${FINCHD_COMMIT}"
 
 # nerdctl
 NERDCTL_PACKAGE="github.com/containerd/nerdctl"
 NERDCTL_MODULE="github.com/containerd/nerdctl/v2"
-NERDCTL_RELEASE="2.1.6"
-NERDCTL_COMMIT="59253e9931873e79b92fe3400f14e69d6be34025"
+NERDCTL_RELEASE=""
+NERDCTL_COMMIT=""
 NERDCTL_SRC=nerdctl-"${NERDCTL_COMMIT}"
 NERDCTL_VERSION="v$(echo "$NERDCTL_RELEASE" | sed 's/-.*//')"
 
 # buildkit
 BUILDKIT_PACKAGE="github.com/moby/buildkit"
-BUILDKIT_RELEASE="0.24.0"
-BUILDKIT_COMMIT="b772c318368090fb2ffc9c0fed92e0a35bf82389"
+BUILDKIT_RELEASE=""
+BUILDKIT_COMMIT=""
 BUILDKIT_SRC=buildkit-"${BUILDKIT_COMMIT}"
 BUILDKIT_VERSION=$(echo "$BUILDKIT_RELEASE" | sed 's/-.*//')
 
 # soci
 SOCI_PACKAGE="github.com/awslabs/soci-snapshotter"
-SOCI_RELEASE="0.11.1"
-SOCI_COMMIT="28781de6731978b2e2f0f43573a345e9fa14dbd1"
+SOCI_RELEASE=""
+SOCI_COMMIT=""
 SOCI_SRC=soci-snapshotter-"${SOCI_COMMIT}"
 SOCI_GO_LDFLAGS="-ldflags '-s -w -X ${SOCI_PACKAGE}/version.Version=v${SOCI_RELEASE} -X ${SOCI_PACKAGE}/version.Revision=${SOCI_COMMIT}'"
 
 # cni
 CNI_PACKAGE="github.com/containernetworking/plugins"
-CNI_RELEASE="1.8.0"
-CNI_COMMIT="0e648479e11c2c6d9109b14fc0c9ac64c677861b"
+CNI_RELEASE=""
+CNI_COMMIT=""
 CNI_SRC=plugins-"${CNI_COMMIT}"
 
 # cosign
